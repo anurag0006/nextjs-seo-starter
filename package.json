@@ -1,0 +1,30 @@
+{
+  "name": "nextjs-seo-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Next.js SEO starter (Pages Router): JSON-LD structured data graph, sitemap index, robots.txt, llms.txt, canonical, Open Graph and FAQ schema.",
+  "license": "MIT",
+  "author": "Anurag Kamboj (https://anuragkamboj.com)",
+  "keywords": ["nextjs", "seo", "nextjs-seo", "json-ld", "structured-data", "schema-org", "sitemap", "robots-txt", "llms-txt", "open-graph", "starter", "template"],
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "next": "^16.4.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.14",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.4.5",
+    "postcss": "^8.4.21",
+    "tailwindcss": "^3.3.1"
+  }
+}
