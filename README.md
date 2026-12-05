@@ -26,7 +26,7 @@ Stack: Next.js 16, React 19, plain JavaScript, Tailwind CSS 3. No SEO libraries.
 ## Quick start
 
 ```bash
-git clone <this-repo-url> nextjs-seo-starter
+git clone https://github.com/anurag0006/nextjs-seo-starter.git nextjs-seo-starter
 cd nextjs-seo-starter
 npm install
 cp .env.example .env.local   # set NEXT_PUBLIC_SITE_URL to your domain
